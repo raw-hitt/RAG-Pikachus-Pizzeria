@@ -1,0 +1,6 @@
+@Pikachu_HostAddress = http://localhost:5181
+
+GET {{Pikachu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
